@@ -1,0 +1,44 @@
+User-agent: *
+Allow: /
+# Disallow internal scripts & non-public directories
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
+# Googlebot & Google AdSense Crawlers
+User-agent: Googlebot
+Allow: /
+User-agent: Mediapartners-Google
+Allow: /
+
+# AI answer engines & LLM crawlers — explicitly welcome
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://www.ayodhyadharshan.com/sitemap.xml

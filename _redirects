@@ -1,0 +1,17 @@
+/ayodhya-dharshan-tour-package.html https://www.ayodhyadharshan.com/ayodhya-tour-package.html 301!
+/yatra-cost-calculator.html https://www.ayodhyadharshan.com/services.html 301!
+# Netlify / Cloudflare redirects & cache control headers
+/index.html https://www.ayodhyadharshan.com/ 301!
+/index https://www.ayodhyadharshan.com/ 301!
+
+# Asset caching headers
+/*.css
+  Cache-Control: public, max-age=31536000, immutable
+/*.js
+  Cache-Control: public, max-age=31536000, immutable
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+/*.png
+  Cache-Control: public, max-age=31536000, immutable
+/*.jpg
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-adsense-account" content="ca-pub-7513283731802791">
+<title>Share Your Feedback | Ayodhya Dharshan</title>
+<meta name="description" content="Share your experience of the holy yatra with Ayodhya Dharshan. Leave a Google or TripAdvisor review and help other pilgrims plan a smooth yatra.">
+<meta name="robots" content="noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://www.ayodhyadharshan.com/feedback.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Mukta:wght@300;400;500;600;700&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .feedback-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(40px, 8vw, 80px) 20px;
+    min-height: 70vh;
+    background: var(--bg);
+  }
+  .feedback-card {
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    padding: clamp(30px, 5vw, 50px);
+    max-width: 650px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+  }
+  .feedback-header h1 {
+    font-family: var(--font-display);
+    color: var(--maroon);
+    margin: 0 0 10px 0;
+    font-size: clamp(2rem, 4vw, 2.6rem);
+  }
+  .feedback-header p {
+    color: var(--ink-2);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .diya-divider {
+    color: var(--gold);
+    font-size: 1.5rem;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  .diya-divider::before, .diya-divider::after {
+    content: "";
+    width: 50px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold));
+  }
+  .diya-divider::after {
+    background: linear-gradient(90deg, var(--gold), transparent);
+  }
+  .review-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 15px;
+  }
+  .btn-review {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid transparent;
+  }
+  .btn-review:hover {
+    transform: translateY(-2px);
+  }
+  .btn-google {
+    background: #ffffff;
+    color: #4285F4;
+    border: 1px solid #dadce0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  .btn-google:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  }
+  .btn-tripadvisor {
+    background: #00af87;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,175,135,0.25);
+  }
+  .btn-tripadvisor:hover {
+    box-shadow: 0 6px 18px rgba(0,175,135,0.35);
+  }
+  .review-tips {
+    background: rgba(221,122,31,0.05);
+    border: 1px solid rgba(221,122,31,0.15);
+    border-radius: var(--r-md);
+    padding: 20px;
+    text-align: left;
+    margin-top: 15px;
+    width: 100%;
+  }
+  .review-tips h3 {
+    margin: 0 0 10px 0;
+    color: var(--saffron-deep);
+    font-size: 1.1rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+  }
+  .review-tips ul {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--ink-2);
+    font-size: 0.95rem;
+  }
+  .review-tips li {
+    margin-bottom: 8px;
+  }
+  .review-tips li:last-child {
+    margin-bottom: 0;
+  }
+</style>
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7513283731802791"
+       crossorigin="anonymous"></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ayodhya Dharshan">
+<meta property="og:title" content="Pilgrim Feedback & Reviews | Ayodhya Dharshan">
+<meta property="og:description" content="Share your feedback, reviews, and teerth yatra experiences with Ayodhya Dharshan. Help us serve pilgrims better.">
+<meta property="og:url" content="https://www.ayodhyadharshan.com/feedback.html">
+<meta property="og:image" content="https://www.ayodhyadharshan.com/assets/logo.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Pilgrim Feedback & Reviews | Ayodhya Dharshan",
+  "description": "Share your feedback, reviews, and teerth yatra experiences with Ayodhya Dharshan. Help us serve pilgrims better.",
+  "url": "https://www.ayodhyadharshan.com/feedback.html"
+}
+</script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ayodhyadharshan">
+<meta name="twitter:title" content="Share Your Feedback | Ayodhya Dharshan">
+<meta name="twitter:description" content="Share your experience of the holy yatra with Ayodhya Dharshan. Leave a Google or TripAdvisor review and help other pilgrims plan a smooth yatra.">
+<meta name="twitter:image" content="https://www.ayodhyadharshan.com/assets/reviews/ayodhya-night.jpg">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="Ayodhya Dharshan home">
+      <img width="500" height="500" src="assets/logo.webp" alt="Ayodhya Dharshan Logo" class="brand-mark" fetchpriority="high">
+      <span class="brand-name">Ayodhya Dharshan<small>Teerth Yatra</small></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary" aria-label="Plan Your Yatra"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2C7 9 7 13 12 22 17 13 17 9 12 2Z"/></svg><span class="btn-text">Plan Your Yatra</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="feedback-wrapper">
+  <div class="feedback-card">
+    <div class="feedback-icon" style="font-size:3rem; color:var(--saffron);">📿</div>
+    
+    <div class="feedback-header">
+      <h1 id="feedbackHeadline">Share Your Yatra Experience</h1>
+      <p id="feedbackSubtext">Thank you for traveling with Ayodhya Dharshan. Your review helps other devotees plan a smooth and comfortable pilgrimage to our holy cities.</p>
+    </div>
+    
+    <div class="diya-divider">🪔</div>
+    
+    <div class="review-buttons">
+      <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener" class="btn-review btn-google" id="googleReviewBtn">
+        <!-- Google Logo SVG -->
+        <svg width="20" height="20" viewBox="0 0 24 24">
+          <path fill="#EA4335" d="M12 5.04c1.67 0 3.19.57 4.38 1.69l3.27-3.27C17.67 1.58 15.02 1 12 1 7.37 1 3.4 3.66 1.48 7.55l3.89 3.02C6.35 7.54 8.93 5.04 12 5.04z"/>
+          <path fill="#4285F4" d="M23.49 12.27c0-.81-.07-1.59-.2-2.36H12v4.51h6.46c-.29 1.48-1.14 2.73-2.42 3.57l3.75 2.91c2.2-2.03 3.7-5.03 3.7-8.63z"/>
+          <path fill="#FBBC05" d="M5.37 14.51c-.24-.72-.38-1.5-.38-2.31 0-.81.14-1.59.38-2.31L1.48 6.87C.54 8.76 0 10.82 0 13c0 2.18.54 4.24 1.48 6.13l3.89-3.62z"/>
+          <path fill="#34A853" d="M12 23c3.24 0 5.97-1.07 7.96-2.91l-3.75-2.91c-1.04.7-2.37 1.12-4.21 1.12-3.07 0-5.65-2.5-6.63-5.53L1.48 16.4C3.4 20.34 7.37 23 12 23z"/>
+        </svg>
+        Write a Google Review
+      </a>
+      
+      <a href="https://www.tripadvisor.in/" target="_blank" rel="noopener" class="btn-review btn-tripadvisor" id="tripadvisorReviewBtn">
+        <!-- TripAdvisor logo style icon -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 1c-6.075 0-11 4.925-11 11s4.925 11 11 11 11-4.925 11-11-4.925-11-11-11zm5.25 17c-1.242 0-2.25-1.008-2.25-2.25s1.008-2.25 2.25-2.25 2.25 1.008 2.25 2.25-1.008 2.25-2.25 2.25zm-10.5 0c-1.242 0-2.25-1.008-2.25-2.25s1.008-2.25 2.25-2.25 2.25 1.008 2.25 2.25-1.008 2.25-2.25 2.25zm5.25-5.5c-.828 0-1.5-.672-1.5-1.5s.672-1.5 1.5-1.5 1.5.672 1.5 1.5-.672 1.5-1.5 1.5zm0-4.5c-3.038 0-5.5 2.462-5.5 5.5s2.462 5.5 5.5 5.5 5.5-2.462 5.5-5.5-2.462-5.5-5.5-5.5z"/>
+        </svg>
+        Write a TripAdvisor Review
+      </a>
+    </div>
+    
+    <div class="review-tips">
+      <h3>💡 Tips for Writing Your Review:</h3>
+      <ul>
+        <li>Mention the specific package you booked (e.g. <i>Ayodhya Same Day Tour</i>, <i>5-City Holy Tour</i>, etc.).</li>
+        <li>Share how our arrangements helped (e.g. <b>VIP Darshan Passes</b>, <b>wheelchair support for senior citizens</b>, clean <b>AC Cab/Innova</b>).</li>
+        <li>Name your driver or guide if they were helpful, and comment on the <b>hotels</b> or <b>Sattvic food</b> recommendations.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ===== SACRED YATRA CIRCUITS & GUIDES FOOTER NAV ===== -->
+<section class="bg-amber-950 text-amber-100 py-10 border-t border-amber-800/60" style="background:#2C0B0E; color:#fde68a; padding:40px 20px; font-family:sans-serif; font-size:14px; line-height:1.6;">
+  <div style="max-width:1200px; margin:0 auto; display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:24px;">
+    <div>
+      <h4 style="color:#fbbf24; font-weight:700; font-size:16px; margin-bottom:12px; border-bottom:1px solid #78350f; padding-bottom:6px;">Sacred Yatra Packages</h4>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li><a href="https://www.ayodhyadharshan.com/" style="color:#fef08a; text-decoration:none; font-weight:700;">Ayodhya Darshan Portal</a></li>
+        <li><a href="ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Ayodhya Tour Package</a></li>
+        <li><a href="ayodhya-same-day-tour.html" style="color:#fef08a; text-decoration:none;">Ayodhya Same Day Tour</a></li>
+        <li><a href="ayodhya-varanasi-tour-package.html" style="color:#fef08a; text-decoration:none;">Ayodhya Varanasi Tour Package</a></li>
+        <li><a href="ayodhya-prayagraj-tour-package.html" style="color:#fef08a; text-decoration:none;">Ayodhya Prayagraj Package</a></li>
+        <li><a href="ayodhya-prayagraj-varanasi-tour-package.html" style="color:#fef08a; text-decoration:none;">Ayodhya Kashi Prayagraj Yatra</a></li>
+        <li><a href="full-ramayana-circuit-tour-package.html" style="color:#fef08a; text-decoration:none;">Full Ramayana Circuit Package</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 style="color:#fbbf24; font-weight:700; font-size:16px; margin-bottom:12px; border-bottom:1px solid #78350f; padding-bottom:6px;">Regional Tour Packages</h4>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li><a href="delhi-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Delhi to Ayodhya Package</a></li>
+        <li><a href="mumbai-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Mumbai to Ayodhya Package</a></li>
+        <li><a href="bengaluru-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Bangalore to Ayodhya Package</a></li>
+        <li><a href="kolkata-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Kolkata to Ayodhya Package</a></li>
+        <li><a href="chennai-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Chennai to Ayodhya Package</a></li>
+        <li><a href="hyderabad-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Hyderabad to Ayodhya Package</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 style="color:#fbbf24; font-weight:700; font-size:16px; margin-bottom:12px; border-bottom:1px solid #78350f; padding-bottom:6px;">Other Sacred Destinations</h4>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li><a href="varanasi-same-day-tour-package.html" style="color:#fef08a; text-decoration:none;">Varanasi Same Day Tour</a></li>
+        <li><a href="prayagraj-tour-package.html" style="color:#fef08a; text-decoration:none;">Prayagraj Sangam Tour</a></li>
+        <li><a href="chitrakoot-tour-package.html" style="color:#fef08a; text-decoration:none;">Chitrakoot Dham Package</a></li>
+        <li><a href="naimisharanya-tour-package.html" style="color:#fef08a; text-decoration:none;">Naimisharanya Package</a></li>
+        <li><a href="vindhyachal-tour-package.html" style="color:#fef08a; text-decoration:none;">Vindhyachal Devi Package</a></li>
+        <li><a href="vrindavan-tour-package.html" style="color:#fef08a; text-decoration:none;">Mathura Vrindavan Package</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 style="color:#fbbf24; font-weight:700; font-size:16px; margin-bottom:12px; border-bottom:1px solid #78350f; padding-bottom:6px;">Yatra Travel Guides</h4>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li><a href="blog-ram-mandir-vip-pass-booking-guide.html" style="color:#fef08a; text-decoration:none;">Ram Mandir VIP Pass Guide</a></li>
+        <li><a href="blog-saryu-ghat-aarti-timings-ayodhya-guide.html" style="color:#fef08a; text-decoration:none;">Saryu Aarti Timings Guide</a></li>
+        <li><a href="blog-kashi-vishwanath-sugam-darshan-guide.html" style="color:#fef08a; text-decoration:none;">Kashi Sugam Darshan Guide</a></li>
+        <li><a href="blog-mathura-vrindavan-vip-darshan-guide.html" style="color:#fef08a; text-decoration:none;">Banke Bihari VIP Pass Guide</a></li>
+        <li><a href="blog-faizabad-to-varanasi-distance-travel-guide.html" style="color:#fef08a; text-decoration:none;">Faizabad to Varanasi Distance</a></li>
+        <li><a href="terms.html" style="color:#fef08a; text-decoration:none;">Terms &amp; Cancellation Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="container foot-grid">
+    <div class="foot-brand">
+      <div class="brand" style="margin-bottom:16px;">
+        <img width="500" height="500" src="assets/logo.webp" alt="Ayodhya Dharshan Logo" class="brand-mark" fetchpriority="high">
+        <span class="brand-name" style="color:#FCEFD9;">Ayodhya Dharshan<small>Teerth Yatra</small></span>
+      </div>
+      <p>Soulful, fully-managed pilgrimages across the holiest cities of Uttar Pradesh — guided with reverence and care.</p>
+    </div>
+    <div><h4>Explore</h4>
+      <a href="destinations.html">Destinations</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About Us</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div><h4>Cities</h4>
+      <a href="destinations.html#ayodhya">Ayodhya</a>
+      <a href="destinations.html#varanasi">Varanasi</a>
+      <a href="destinations.html#prayagraj">Prayagraj</a>
+      <a href="destinations.html#chitrakoot">Chitrakoot</a>
+    </div>
+    <div><h4>Reach Us</h4>
+      <a href="tel:+919235222399">+91 92352 22399</a>
+      <a href="mailto:yatra@ayodhyadharshan.com">yatra@ayodhyadharshan.com</a>
+      <a href="contact.html">RTO Office, Ayodhya</a>
+      <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener">Find us on Google Maps</a>
+      <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Ayodhya%20Dharshan%20tour%20packages." target="_blank" rel="noopener">WhatsApp · 24×7</a>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <span>© 2026 Ayodhya Dharshan · Teerth Yatra Seva</span>
+    <span>॥ श्री राम जय राम जय जय राम ॥</span>
+  </div>
+</footer>
+
+<script>
+  // Mobile Nav Toggle
+  const navToggle=document.getElementById('navToggle'), navLinks=document.getElementById('navLinks');
+  navToggle?.addEventListener('click',()=>navLinks.classList.toggle('open'));
+
+  // Personalize page content if user name exists in query string
+  const params = new URLSearchParams(window.location.search);
+  const name = params.get('name') || '';
+  if (name) {
+    document.getElementById('feedbackHeadline').textContent = `Dhanyawad, ${name}!`;
+    document.getElementById('feedbackSubtext').textContent = `Thank you for choosing Ayodhya Dharshan. Please click below to share your experience and write a quick review.`;
+  }
+</script>
+
+<script src="conversion-tracker.js" defer></script>
+
+
+<!-- Mobile Sticky Bottom CTA Bar -->
+<div class="mobile-sticky-cta">
+  <a href="tel:+919235222399" class="cta-call">
+    <svg viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.7,5.25 8.9,6.45 9.27,7.57C9.38,7.92 9.3,8.31 9.03,8.59L6.62,10.79Z"/></svg>
+    <span>Call Now</span>
+  </a>
+  <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Ayodhya%20Dharshan%20tour%20packages." class="cta-whatsapp" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.83 14.12c-.24.68-1.22 1.25-1.7 1.29-.48.04-.97.19-3.07-.63-2.67-1.05-4.4-3.76-4.53-3.94-.13-.18-1.07-1.42-1.07-2.72 0-1.29.67-1.93.91-2.19.24-.26.54-.33.72-.33.18 0 .36.01.52.02.17.01.39-.06.61.47.24.58.82 2.01.89 2.16.07.15.12.33.02.52-.1.19-.21.31-.36.48-.15.17-.32.39-.46.52-.16.15-.33.31-.14.63.19.32.85 1.4 1.82 2.26.97.86 1.79 1.13 2.11 1.26.32.13.51.1.7-.12.19-.22.82-.96 1.04-1.29.22-.33.45-.28.76-.16.31.12 1.99.94 2.33 1.11.34.17.57.26.65.41.08.15.08.88-.16 1.56z"/></svg>
+    <span>WhatsApp Chat</span>
+  </a>
+</div>
+
+
+<!-- Floating WhatsApp Button (Desktop) -->
+<a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Ayodhya%20Dharshan%20tour%20packages." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.83 14.12c-.24.68-1.22 1.25-1.7 1.29-.48.04-.97.19-3.07-.63-2.67-1.05-4.4-3.76-4.53-3.94-.13-.18-1.07-1.42-1.07-2.72 0-1.29.67-1.93.91-2.19.24-.26.54-.33.72-.33.18 0 .36.01.52.02.17.01.39-.06.61.47.24.58.82 2.01.89 2.16.07.15.12.33.02.52-.1.19-.21.31-.36.48-.15.17-.32.39-.46.52-.16.15-.33.31-.14.63.19.32.85 1.4 1.82 2.26.97.86 1.79 1.13 2.11 1.26.32.13.51.1.7-.12.19-.22.82-.96 1.04-1.29.22-.33.45-.28.76-.16.31.12 1.99.94 2.33 1.11.34.17.57.26.65.41.08.15.08.88-.16 1.56z"/></svg>
+</a>
+
+</body>
+</html>
