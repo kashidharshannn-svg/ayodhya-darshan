@@ -1,11 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval';">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HN8VZ8DYLD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HN8VZ8DYLD');
+</script>
+
+
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="permissions-policy" content="geolocation=(), microphone=(), camera=()">
 <link rel="alternate" hreflang="en-IN" href="https://www.ayodhyadharshan.com/">
 <link rel="alternate" hreflang="x-default" href="https://www.ayodhyadharshan.com/">
 
@@ -79,7 +85,7 @@
       "priceRange": "₹₹",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Near RTO Office",
+        "streetAddress": "Near RTO Office, Ayodhya Bypass Road",
         "addressLocality": "Ayodhya",
         "addressRegion": "Uttar Pradesh",
         "postalCode": "224123",
@@ -984,38 +990,45 @@
 <!-- ===== HERO ===== -->
 <main id="main-content">
 <header class="hero">
-  <!-- ===== HANGING TEMPLE BELLS FROM NAV ===== -->
-  <div class="nav-hanging-bells-container">
-    <!-- Bell 1: Under About link (hangs down to above Ayodhya Darshan title) -->
-    <div class="hanging-bell-item bell-about" id="hangingBellAbout" onclick="ringTempleBell('about')" title="Ring Temple Bell (About)">
-      <div class="nav-bell-chain"></div>
-      <div class="nav-bell-body">🔔</div>
-    </div>
-    <!-- Bell 2: Under Blog link -->
-    <div class="hanging-bell-item bell-blog" id="hangingBellBlog" onclick="ringTempleBell('blog')" title="Ring Temple Bell (Blog)">
-      <div class="nav-bell-chain"></div>
-      <div class="nav-bell-body">🔔</div>
-    </div>
-  </div>
-
   <div class="container hero-grid">
     <div class="hero-copy reveal in">
       <div class="govt-badge">
         <span class="dot"></span>
-        <span class="text">Govt. Registered UP Yatra Agency (GSTIN: 09CJPPJ6346G1ZR)</span>
+        <span class="text">GST Registered Pilgrimage Operator (GSTIN: 09CJPPJ6346G1ZR)</span>
       </div>
       <p class="eyebrow">॥ Complete UP Sacred Circuit: Ayodhya · Kashi · Vrindavan ॥</p>
       <h1 class="display">
         <span style="display:block;">Ayodhya Darshan 2026</span>
         <span style="display:block; font-size:clamp(1.4rem,2.6vw,2.35rem); color:var(--saffron-deep); font-weight:600; margin-top:4px;">Ram Mandir Tour Packages &amp; VIP Yatra Guide</span>
       </h1>
-      <p class="lead">Plan your holy <strong>Ayodhya Darshan</strong> with verified <a href="ayodhya-tour-package.html" style="color:var(--maroon);font-weight:600;text-decoration:underline;">Ayodhya tour packages</a>, <a href="ayodhya-guide.html" style="color:var(--maroon);font-weight:600;text-decoration:underline;">Ram Mandir timings</a>, and Sugam darshan pass assistance. Private AC cabs, 3★/4★ hotels, and 24/7 yatra care across Ayodhya, Varanasi, and Prayagraj.</p>
+      <p class="lead">Plan your holy <strong>Ayodhya Darshan</strong> from <strong>₹1,499/day</strong> (3-Day Packages from <strong>₹7,900</strong>) with private AC cabs, verified 3★/4★ hotels near Ram Mandir, free official <a href="https://online.srjbtkshetra.org" target="_blank" rel="noopener" style="color:var(--maroon);font-weight:600;text-decoration:underline;">srjbtkshetra.org</a> Sugam Darshan guidance, and 24×7 local care.</p>
       <div class="hero-actions">
-        <a href="destinations.html" class="btn btn-saffron">Explore All UP Destinations
+        <a href="#packages" class="btn btn-saffron">See Packages (From ₹1,499)
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="contact.html" class="btn btn-ghost">Talk to a Yatra Guide</a>
+        <a href="#homepageCallbackForm" class="btn btn-ghost">Get Free Callback</a>
       </div>
+
+      <div class="hero-callback-card" id="quick-callback">
+        <p style="margin:0 0 10px; font-weight:700; color:var(--maroon); font-size:0.96rem;">Request an Instant Yatra Callback &amp; Itinerary</p>
+        <form id="homepageCallbackForm" action="thankyou.html" method="POST" data-web3forms="true" data-callback="true" data-form-name="Homepage Quick Callback">
+          <div class="hero-callback-grid">
+            <input type="text" name="name" required placeholder="Your Name" aria-label="Your Name">
+            <input type="tel" name="phone" required placeholder="WhatsApp / Mobile (+91)" aria-label="Phone Number">
+            <select name="city" aria-label="Select Package">
+              <option value="Ayodhya Tour Package (2N/3D)">Ayodhya 2N/3D (₹7,900)</option>
+              <option value="Ayodhya Same Day Tour">1-Day Sightseeing (₹1,499)</option>
+              <option value="Ayodhya Varanasi Tour Package">Ayodhya + Kashi 4D (₹12,900)</option>
+              <option value="Ayodhya Prayagraj Varanasi Tour Package">Ayodhya + Prayagraj + Kashi 5D</option>
+              <option value="Senior Citizen &amp; Family Yatra">Senior Citizen / Family Yatra</option>
+            </select>
+            <button type="submit" class="btn btn-primary" style="white-space:nowrap;">Get Quote</button>
+          </div>
+        </form>
+        <p style="margin:8px 0 0; font-size:0.82rem; color:var(--ink-3);">Zero spam · Replies in 15 mins · Or <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20an%20Ayodhya%20Darshan%20quote." target="_blank" rel="noopener" style="color:var(--maroon);font-weight:600;text-decoration:underline;">WhatsApp +91 92352 22399</a></p>
+      </div>
+
       <div class="hero-trust">
+        <div class="t"><b><a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">4.9★</a></b><span>Google Maps Rated</span></div>
         <div class="t"><b>12,000+</b><span>Pilgrims guided</span></div>
         <div class="t"><b>8 Sacred Cities</b><span>Ayodhya · Kashi · Vrindavan</span></div>
         <div class="t"><b>24×7</b><span>On-yatra support</span></div>
@@ -1131,6 +1144,10 @@
       <a href="pune-to-ayodhya-tour-package.html" class="card" style="padding:20px; text-align:center; border:1px solid var(--line); border-radius:var(--r-md); background:white; color:inherit; text-decoration:none; box-shadow:var(--shadow-sm); transition:transform 0.2s;">
         <h3 style="color:var(--maroon); margin-bottom:5px; font-size:1.15rem;">Pune</h3>
         <span style="font-size:0.85rem; color:var(--saffron-deep); font-weight:600;">Pune to Ayodhya Package</span>
+      </a>
+      <a href="coimbatore-to-ayodhya-tour-package.html" class="card" style="padding:20px; text-align:center; border:1px solid var(--line); border-radius:var(--r-md); background:white; color:inherit; text-decoration:none; box-shadow:var(--shadow-sm); transition:transform 0.2s;">
+        <h3 style="color:var(--maroon); margin-bottom:5px; font-size:1.15rem;">Coimbatore</h3>
+        <span style="font-size:0.85rem; color:var(--saffron-deep); font-weight:600;">Coimbatore to Ayodhya Package</span>
       </a>
       <a href="nagpur-to-ayodhya-tour-package.html" class="card" style="padding:20px; text-align:center; border:1px solid var(--line); border-radius:var(--r-md); background:white; color:inherit; text-decoration:none; box-shadow:var(--shadow-sm); transition:transform 0.2s;">
         <h3 style="color:var(--maroon); margin-bottom:5px; font-size:1.15rem;">Nagpur</h3>
@@ -1634,6 +1651,9 @@
         <li><a href="bengaluru-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Bangalore to Ayodhya Package</a></li>
         <li><a href="kolkata-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Kolkata to Ayodhya Package</a></li>
         <li><a href="chennai-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Chennai to Ayodhya Package</a></li>
+        <li><a href="coimbatore-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Coimbatore to Ayodhya Package</a></li>
+        <li><a href="ahmedabad-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Ahmedabad to Ayodhya Package</a></li>
+        <li><a href="patna-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Patna to Ayodhya Package</a></li>
         <li><a href="hyderabad-to-ayodhya-tour-package.html" style="color:#fef08a; text-decoration:none;">Hyderabad to Ayodhya Package</a></li>
       </ul>
     </div>
@@ -1688,7 +1708,7 @@
     <div><h4>Reach Us</h4>
       <a href="tel:+919235222399">+91 92352 22399</a>
       <a href="mailto:yatra@ayodhyadharshan.com">yatra@ayodhyadharshan.com</a>
-      <a href="contact.html">RTO Office, Ayodhya</a>
+      <a href="contact.html">Near RTO Office, Ayodhya Bypass Road, Ayodhya 224123</a>
       <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener">Find us on Google Maps</a>
       <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Ayodhya%20Dharshan%20tour%20packages." target="_blank" rel="noopener">WhatsApp · 24×7</a>
     </div>
@@ -1710,21 +1730,21 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 /* ===== Interactive UP map ===== */
 const CITIES=[
-  {id:'ayodhya',   name:'Ayodhya',     sub:'Shri Ram Janmabhoomi', x:67, y:54, feat:true,
+  {id:'ayodhya',   name:'Ayodhya',     sub:'Shri Ram Janmabhoomi', x:67, y:54, feat:true, img:'assets/destinations/ram-mandir.webp',
     blurb:'Darshan at the Ram Mandir, Hanuman Garhi & a sacred dip in the Saryu.'},
-  {id:'varanasi',  name:'Varanasi',    sub:'Kashi Vishwanath',     x:77.5, y:75, feat:true,
+  {id:'varanasi',  name:'Varanasi',    sub:'Kashi Vishwanath',     x:77.5, y:75, feat:true, img:'assets/destinations/ganga-aarti.webp',
     blurb:'The eternal city — Vishwanath darshan and the grand Ganga Aarti.'},
-  {id:'prayagraj', name:'Prayagraj',   sub:'Triveni Sangam',       x:62, y:73, feat:true,
+  {id:'prayagraj', name:'Prayagraj',   sub:'Triveni Sangam',       x:62, y:73, feat:true, img:'assets/destinations/triveni-sangam.webp',
     blurb:'The holy confluence of Ganga, Yamuna and the unseen Saraswati.'},
-  {id:'chitrakoot',name:'Chitrakoot',  sub:"Ram's Vanvas",         x:50, y:78, feat:false,
+  {id:'chitrakoot',name:'Chitrakoot',  sub:"Ram's Vanvas",         x:50, y:78, feat:false, img:'assets/destinations/ram-mandir.webp',
     blurb:'Forest of the exile — Ramghat, Kamadgiri and Sphatik Shila.'},
-  {id:'vindhyachal',name:'Vindhyachal',sub:'Shakti Peeth',         x:71, y:79, feat:false,
+  {id:'vindhyachal',name:'Vindhyachal',sub:'Shakti Peeth',         x:71, y:79, feat:false, img:'assets/destinations/ganga-aarti.webp',
     blurb:'Seat of Maa Vindhyavasini, one of the great Shakti Peeths.'},
-  {id:'naimisharanya',name:'Naimisharanya',sub:'Rishi Tapobhumi', x:46, y:46, feat:false,
+  {id:'naimisharanya',name:'Naimisharanya',sub:'Rishi Tapobhumi', x:46, y:46, feat:false, img:'assets/destinations/triveni-sangam.webp',
     blurb:'The forest where the 18 Puranas were first recited to the sages.'},
-  {id:'mathura',   name:'Mathura',     sub:'Krishna Janmabhoomi',  x:12, y:47, feat:true,
+  {id:'mathura',   name:'Mathura',     sub:'Krishna Janmabhoomi',  x:12, y:47, feat:true, img:'assets/destinations/prem-mandir.webp',
     blurb:'Birthplace of Lord Krishna, on the banks of the Yamuna at Vishram Ghat.'},
-  {id:'vrindavan', name:'Vrindavan',   sub:'Banke Bihari · Braj',  x:19, y:41, feat:false,
+  {id:'vrindavan', name:'Vrindavan',   sub:'Banke Bihari · Braj',  x:19, y:41, feat:false, img:'assets/destinations/prem-mandir.webp',
     blurb:'The land of Krishna’s childhood lila — Banke Bihari and the Prem Mandir.'}
 ];
 
@@ -1744,7 +1764,7 @@ const CITIES=[
       if(active===b){ hidePop(); return; }
       active&&active.classList.remove('active'); b.classList.add('active'); active=b;
       pop.style.left=c.x+'%'; pop.style.top=c.y+'%';
-      pop.innerHTML='<div class="pop-img ph"></div><div class="pop-body"><span class="pop-sub">'+c.sub+'</span><h4>'+c.name+'</h4><p>'+c.blurb+'</p><a class="link-arrow" href="destinations.html#'+c.id+'">Explore '+c.name+' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>';
+      pop.innerHTML='<div class="pop-img"><img src="'+c.img+'" alt="'+c.name+'" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div><div class="pop-body"><span class="pop-sub">'+c.sub+'</span><h4>'+c.name+'</h4><p>'+c.blurb+'</p><a class="link-arrow" href="destinations.html#'+c.id+'">Explore '+c.name+' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>';
       pop.classList.add('show');
     });
     stage.appendChild(b);
@@ -1822,12 +1842,15 @@ function toggleModalMute(e) {
 <!-- Mobile Sticky Bottom CTA Bar -->
 <div class="mobile-sticky-cta">
   <a href="tel:+919235222399" class="cta-call">
-    <svg viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.7,5.25 8.9,6.45 9.27,7.57C9.38,7.92 9.3,8.31 9.03,8.59L6.62,10.79Z"/></svg>
-    <span>Call Now</span>
+    <svg viewBox="0 0 24 24" style="width: 18px; height: 18px;"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.7,5.25 8.9,6.45 9.27,7.57C9.38,7.92 9.3,8.31 9.03,8.59L6.62,10.79Z"/></svg>
+    <span>Call</span>
+  </a>
+  <a href="#homepageCallbackForm" class="cta-quote">
+    <span>Get Quote</span>
   </a>
   <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Ayodhya%20Dharshan%20tour%20packages." class="cta-whatsapp" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.83 14.12c-.24.68-1.22 1.25-1.7 1.29-.48.04-.97.19-3.07-.63-2.67-1.05-4.4-3.76-4.53-3.94-.13-.18-1.07-1.42-1.07-2.72 0-1.29.67-1.93.91-2.19.24-.26.54-.33.72-.33.18 0 .36.01.52.02.17.01.39-.06.61.47.24.58.82 2.01.89 2.16.07.15.12.33.02.52-.1.19-.21.31-.36.48-.15.17-.32.39-.46.52-.16.15-.33.31-.14.63.19.32.85 1.4 1.82 2.26.97.86 1.79 1.13 2.11 1.26.32.13.51.1.7-.12.19-.22.82-.96 1.04-1.29.22-.33.45-.28.76-.16.31.12 1.99.94 2.33 1.11.34.17.57.26.65.41.08.15.08.88-.16 1.56z"/></svg>
-    <span>WhatsApp Chat</span>
+    <svg viewBox="0 0 24 24" style="width: 18px; height: 18px;"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.83 14.12c-.24.68-1.22 1.25-1.7 1.29-.48.04-.97.19-3.07-.63-2.67-1.05-4.4-3.76-4.53-3.94-.13-.18-1.07-1.42-1.07-2.72 0-1.29.67-1.93.91-2.19.24-.26.54-.33.72-.33.18 0 .36.01.52.02.17.01.39-.06.61.47.24.58.82 2.01.89 2.16.07.15.12.33.02.52-.1.19-.21.31-.36.48-.15.17-.32.39-.46.52-.16.15-.33.31-.14.63.19.32.85 1.4 1.82 2.26.97.86 1.79 1.13 2.11 1.26.32.13.51.1.7-.12.19-.22.82-.96 1.04-1.29.22-.33.45-.28.76-.16.31.12 1.99.94 2.33 1.11.34.17.57.26.65.41.08.15.08.88-.16 1.56z"/></svg>
+    <span>WhatsApp</span>
   </a>
 </div>
 

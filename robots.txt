@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-# Disallow internal scripts & non-public directories
 Disallow: /scripts/
 Disallow: /ayodhya-landing-main/
 Disallow: /screenshots/
@@ -10,38 +9,132 @@ Disallow: /uploads/
 # Googlebot & Google AdSense Crawlers
 User-agent: Googlebot
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Mediapartners-Google
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
 
-# AI answer engines & LLM crawlers — explicitly welcome
+# AI answer engines & LLM crawlers — explicitly welcome on public content
 User-agent: GPTBot
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: ClaudeBot
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Claude-Web
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: anthropic-ai
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: PerplexityBot
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Perplexity-User
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Google-Extended
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Bingbot
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Amazonbot
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
+
 User-agent: Bytespider
 Allow: /
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
 
 Sitemap: https://www.ayodhyadharshan.com/sitemap.xml
 

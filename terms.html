@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HN8VZ8DYLD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HN8VZ8DYLD');
+</script>
 <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
 <meta charset="UTF-8">
@@ -57,13 +65,19 @@
 <body class="bg-amber-50 text-slate-800">
 <nav class="site-nav">
   <div class="nav-inner">
-    <a class="brand" href="index.html"><img src="assets/logo.webp" alt="Ayodhya Dharshan Logo" width="60" height="60" class="brand-mark"><span class="brand-name">Ayodhya Dharshan<small>Ayodhya · Kashi · Vrindavan Yatras</small></span></a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
+    <a class="brand" href="/"><img src="assets/logo.webp" alt="Ayodhya Dharshan Logo" width="60" height="60" class="brand-mark"><span class="brand-name">Ayodhya Dharshan<small>Ayodhya · Kashi · Vrindavan Yatras</small></span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="/">Home</a>
       <a href="destinations.html">Destinations</a>
       <a href="services.html">Services</a>
       <a href="blog.html">Blog</a>
       <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary"><span class="btn-text">Plan Your Yatra</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
   </div>
 </nav>
@@ -167,5 +181,16 @@
   </a>
 </div>
 
+<script>
+(function(){
+  var t=document.getElementById('navToggle'), l=document.getElementById('navLinks');
+  if(t && l){
+    t.addEventListener('click', function(){
+      var open = l.classList.toggle('open');
+      t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+})();
+</script>
 </body>
 </html>
