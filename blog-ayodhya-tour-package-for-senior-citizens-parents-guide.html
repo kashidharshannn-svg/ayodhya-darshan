@@ -1,6 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script>
+(function(){
+  try {
+    if (window.location && window.location.search) {
+      var sp = new URLSearchParams(window.location.search);
+      var rm = /^(name|fullname|full_name|fname|lname|phone|mobile|tel|contact|whatsapp|wa|email|mail|e-mail|msg|message|text|body|notes|comment|pickup|address|date|dates|travel_date|checkin|people|travellers|guests|pax|customer|user|lead|lead_id|otp|token)$/i;
+      var dirty = false;
+      Array.from(sp.keys()).forEach(function(k) {
+        var v = sp.get(k) || '';
+        if (rm.test(k) || /@/.test(v) || /\b\d{10,}\b/.test(v.replace(/[\s\-()+]/g, ''))) {
+          sp.delete(k);
+          dirty = true;
+        }
+      });
+      if (dirty && window.history && typeof window.history.replaceState === 'function') {
+        var qs = sp.toString();
+        window.history.replaceState(null, document.title, window.location.pathname + (qs ? '?' + qs : '') + (window.location.hash || ''));
+      }
+    }
+  } catch (e) {}
+  document.addEventListener('click', function(ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]') : null;
+    if (!a) return;
+    var rawHref = a.getAttribute('href') || '';
+    if (rawHref.indexOf('?') === -1) return;
+    var fullUrl = a.href;
+    var baseHref = rawHref.split('?')[0];
+    var openBlank = (a.getAttribute('target') || '').toLowerCase() === '_blank';
+    ev.preventDefault();
+    a.setAttribute('href', baseHref);
+    if (openBlank) {
+      var w = window.open(fullUrl, '_blank', 'noopener');
+      if (!w) window.location.href = fullUrl;
+    } else {
+      window.location.href = fullUrl;
+    }
+    setTimeout(function() {
+      a.setAttribute('href', rawHref);
+    }, 0);
+  }, true);
+})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HN8VZ8DYLD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HN8VZ8DYLD');
+</script>
 <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
 <meta charset="UTF-8">
@@ -192,12 +242,12 @@
 
 <nav class="site-nav">
   <div class="nav-inner">
-    <a class="brand" href="index.html" aria-label="Ayodhya Dharshan home">
+    <a class="brand" href="/" aria-label="Ayodhya Dharshan home">
       <img width="500" height="500" src="assets/logo.webp" alt="Ayodhya Dharshan Logo" class="brand-mark" fetchpriority="high">
       <span class="brand-name">Ayodhya Dharshan<small>Ayodhya · Kashi · Vrindavan Yatras</small></span>
     </a>
     <div class="nav-links" id="navLinks">
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="destinations.html">Destinations</a>
       <a href="services.html">Services</a>
       <a href="about.html">About</a>
@@ -212,7 +262,7 @@
 
 <header class="section section--tight center" style="background:var(--bg-panel); border-bottom:1px solid var(--line-soft); padding:60px 0 40px;">
   <div class="container" style="max-width:920px;">
-    <p class="crumb" style="font-size:0.9rem; margin-bottom:12px;"><a href="index.html" style="color:var(--maroon); text-decoration:none;">Home</a> &nbsp;/&nbsp; <a href="blog.html" style="color:var(--maroon); text-decoration:none;">Yatra Blog</a> &nbsp;/&nbsp; Ayodhya Package for Senior Citizens</p>
+    <p class="crumb" style="font-size:0.9rem; margin-bottom:12px;"><a href="/" style="color:var(--maroon); text-decoration:none;">Home</a> &nbsp;/&nbsp; <a href="blog.html" style="color:var(--maroon); text-decoration:none;">Yatra Blog</a> &nbsp;/&nbsp; Ayodhya Package for Senior Citizens</p>
     <span class="eyebrow center" style="color:var(--saffron-deep); font-weight:700; text-transform:uppercase; letter-spacing:0.08em;">Elder-Care Pilgrimage Seva</span>
     <h1 class="display" style="font-size:clamp(2.1rem,4.5vw,3.6rem); line-height:1.15; margin:16px 0 20px; color:var(--maroon); font-family:var(--font-display);">
       Ayodhya Tour Package for Senior Citizens 2026: Wheelchair, VIP Darshan, Hotels &amp; Price Guide
@@ -370,7 +420,7 @@
       <div style="border-left:3px solid var(--saffron); padding-left:16px; margin-bottom:16px;">
         <h3 style="color:var(--saffron-deep); margin:0 0 6px; font-size:1.15rem;">Day 1: Gentle Arrival, Lift Hotel Check-in &amp; Evening Saryu Aarti</h3>
         <ul style="margin:0; padding-left:20px; line-height:1.7; color:#444;">
-          <li>Pickup from Ayodhya Airport (AYX) or Railway Station in an AC sedan/Ertiga with smooth driving assistance.</li>
+          <li>Pickup from Ayodhya Airport (AYJ) or Railway Station in an AC sedan/Ertiga with smooth driving assistance.</li>
           <li>Check-in at pre-verified elevator-equipped hotel. Leisurely hot sattvic lunch and 2-3 hours of afternoon rest.</li>
           <li>05:30 PM: Drive to Naya Ghat / Ram Ki Paidi. Special seating arrangements arranged for watching the divine <strong>Saryu Maha Aarti</strong> without standing in crowd pushes. Overnight stay.</li>
         </ul>

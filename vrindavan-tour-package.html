@@ -1,11 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval';">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+<!-- Google tag (gtag.js) -->
+<script>
+(function(){
+  try {
+    if (window.location && window.location.search) {
+      var sp = new URLSearchParams(window.location.search);
+      var rm = /^(name|fullname|full_name|fname|lname|phone|mobile|tel|contact|whatsapp|wa|email|mail|e-mail|msg|message|text|body|notes|comment|pickup|address|date|dates|travel_date|checkin|people|travellers|guests|pax|customer|user|lead|lead_id|otp|token)$/i;
+      var dirty = false;
+      Array.from(sp.keys()).forEach(function(k) {
+        var v = sp.get(k) || '';
+        if (rm.test(k) || /@/.test(v) || /\b\d{10,}\b/.test(v.replace(/[\s\-()+]/g, ''))) {
+          sp.delete(k);
+          dirty = true;
+        }
+      });
+      if (dirty && window.history && typeof window.history.replaceState === 'function') {
+        var qs = sp.toString();
+        window.history.replaceState(null, document.title, window.location.pathname + (qs ? '?' + qs : '') + (window.location.hash || ''));
+      }
+    }
+  } catch (e) {}
+  document.addEventListener('click', function(ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]') : null;
+    if (!a) return;
+    var rawHref = a.getAttribute('href') || '';
+    if (rawHref.indexOf('?') === -1) return;
+    var fullUrl = a.href;
+    var baseHref = rawHref.split('?')[0];
+    var openBlank = (a.getAttribute('target') || '').toLowerCase() === '_blank';
+    ev.preventDefault();
+    a.setAttribute('href', baseHref);
+    if (openBlank) {
+      var w = window.open(fullUrl, '_blank', 'noopener');
+      if (!w) window.location.href = fullUrl;
+    } else {
+      window.location.href = fullUrl;
+    }
+    setTimeout(function() {
+      a.setAttribute('href', rawHref);
+    }, 0);
+  }, true);
+})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HN8VZ8DYLD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HN8VZ8DYLD');
+</script>
+
+
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="permissions-policy" content="geolocation=(), microphone=(), camera=()">
 <link rel="alternate" hreflang="en-IN" href="https://www.ayodhyadharshan.com/vrindavan-tour-package.html">
 <link rel="alternate" hreflang="x-default" href="https://www.ayodhyadharshan.com/vrindavan-tour-package.html">
 
@@ -173,12 +221,12 @@
 
 <nav class="site-nav">
   <div class="nav-inner">
-    <a class="brand" href="index.html" aria-label="Ayodhya Dharshan home">
+    <a class="brand" href="/" aria-label="Ayodhya Dharshan home">
       <img width="500" height="500" src="assets/logo.webp" alt="Ayodhya Dharshan Logo" class="brand-mark" fetchpriority="high">
       <span class="brand-name">Ayodhya Dharshan<small>Teerth Yatra</small></span>
     </a>
     <div class="nav-links" id="navLinks">
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="destinations.html">Destinations</a>
       <a href="services.html">Services</a>
       <a href="about.html">About</a>
@@ -197,7 +245,7 @@
 
 <section class="page-hero">
   <div class="container">
-    <p class="crumb"><a href="index.html">Home</a> &nbsp;/&nbsp; <a href="destinations.html">Destinations</a> &nbsp;/&nbsp; Vrindavan</p>
+    <p class="crumb"><a href="/">Home</a> &nbsp;/&nbsp; <a href="destinations.html">Destinations</a> &nbsp;/&nbsp; Vrindavan</p>
     <p class="eyebrow">Dedicated Vrindavan Tour Package 2026</p>
     <h1 class="display" style="font-size:clamp(2.2rem,4.5vw,3.8rem); line-height:1.2; max-width:950px; margin-bottom:12px;">
       Vrindavan Tour Package 2026
@@ -429,7 +477,7 @@
     <div><h4>Reach Us</h4>
       <a href="tel:+919235222399">+91 92352 22399</a>
       <a href="mailto:yatra@ayodhyadharshan.com">yatra@ayodhyadharshan.com</a>
-      <a href="contact.html">RTO Office, Ayodhya</a>
+      <a href="contact.html">Near RTO Office, Ayodhya Bypass Road, Ayodhya 224123</a>
       <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener">Find us on Google Maps</a>
       <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Vrindavan%20tour%20package." target="_blank" rel="noopener">WhatsApp · 24×7</a>
     </div>

@@ -1,6 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script>
+(function(){
+  try {
+    if (window.location && window.location.search) {
+      var sp = new URLSearchParams(window.location.search);
+      var rm = /^(name|fullname|full_name|fname|lname|phone|mobile|tel|contact|whatsapp|wa|email|mail|e-mail|msg|message|text|body|notes|comment|pickup|address|date|dates|travel_date|checkin|people|travellers|guests|pax|customer|user|lead|lead_id|otp|token)$/i;
+      var dirty = false;
+      Array.from(sp.keys()).forEach(function(k) {
+        var v = sp.get(k) || '';
+        if (rm.test(k) || /@/.test(v) || /\b\d{10,}\b/.test(v.replace(/[\s\-()+]/g, ''))) {
+          sp.delete(k);
+          dirty = true;
+        }
+      });
+      if (dirty && window.history && typeof window.history.replaceState === 'function') {
+        var qs = sp.toString();
+        window.history.replaceState(null, document.title, window.location.pathname + (qs ? '?' + qs : '') + (window.location.hash || ''));
+      }
+    }
+  } catch (e) {}
+  document.addEventListener('click', function(ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]') : null;
+    if (!a) return;
+    var rawHref = a.getAttribute('href') || '';
+    if (rawHref.indexOf('?') === -1) return;
+    var fullUrl = a.href;
+    var baseHref = rawHref.split('?')[0];
+    var openBlank = (a.getAttribute('target') || '').toLowerCase() === '_blank';
+    ev.preventDefault();
+    a.setAttribute('href', baseHref);
+    if (openBlank) {
+      var w = window.open(fullUrl, '_blank', 'noopener');
+      if (!w) window.location.href = fullUrl;
+    } else {
+      window.location.href = fullUrl;
+    }
+    setTimeout(function() {
+      a.setAttribute('href', rawHref);
+    }, 0);
+  }, true);
+})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HN8VZ8DYLD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HN8VZ8DYLD');
+</script>
 <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
 <meta charset="UTF-8">
@@ -57,13 +107,19 @@
 <body class="bg-amber-50 text-slate-800">
 <nav class="site-nav">
   <div class="nav-inner">
-    <a class="brand" href="index.html"><img src="assets/logo.webp" alt="Ayodhya Dharshan Logo" width="60" height="60" class="brand-mark"><span class="brand-name">Ayodhya Dharshan<small>Ayodhya · Kashi · Vrindavan Yatras</small></span></a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
+    <a class="brand" href="/"><img src="assets/logo.webp" alt="Ayodhya Dharshan Logo" width="60" height="60" class="brand-mark"><span class="brand-name">Ayodhya Dharshan<small>Ayodhya · Kashi · Vrindavan Yatras</small></span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="/">Home</a>
       <a href="destinations.html">Destinations</a>
       <a href="services.html">Services</a>
       <a href="blog.html">Blog</a>
       <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary"><span class="btn-text">Plan Your Yatra</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
   </div>
 </nav>
@@ -167,5 +223,16 @@
   </a>
 </div>
 
+<script>
+(function(){
+  var t=document.getElementById('navToggle'), l=document.getElementById('navLinks');
+  if(t && l){
+    t.addEventListener('click', function(){
+      var open = l.classList.toggle('open');
+      t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+})();
+</script>
 </body>
 </html>

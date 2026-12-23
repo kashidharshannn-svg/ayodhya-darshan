@@ -1,11 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval';">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+<!-- Google tag (gtag.js) -->
+<script>
+(function(){
+  try {
+    if (window.location && window.location.search) {
+      var sp = new URLSearchParams(window.location.search);
+      var rm = /^(name|fullname|full_name|fname|lname|phone|mobile|tel|contact|whatsapp|wa|email|mail|e-mail|msg|message|text|body|notes|comment|pickup|address|date|dates|travel_date|checkin|people|travellers|guests|pax|customer|user|lead|lead_id|otp|token)$/i;
+      var dirty = false;
+      Array.from(sp.keys()).forEach(function(k) {
+        var v = sp.get(k) || '';
+        if (rm.test(k) || /@/.test(v) || /\b\d{10,}\b/.test(v.replace(/[\s\-()+]/g, ''))) {
+          sp.delete(k);
+          dirty = true;
+        }
+      });
+      if (dirty && window.history && typeof window.history.replaceState === 'function') {
+        var qs = sp.toString();
+        window.history.replaceState(null, document.title, window.location.pathname + (qs ? '?' + qs : '') + (window.location.hash || ''));
+      }
+    }
+  } catch (e) {}
+  document.addEventListener('click', function(ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]') : null;
+    if (!a) return;
+    var rawHref = a.getAttribute('href') || '';
+    if (rawHref.indexOf('?') === -1) return;
+    var fullUrl = a.href;
+    var baseHref = rawHref.split('?')[0];
+    var openBlank = (a.getAttribute('target') || '').toLowerCase() === '_blank';
+    ev.preventDefault();
+    a.setAttribute('href', baseHref);
+    if (openBlank) {
+      var w = window.open(fullUrl, '_blank', 'noopener');
+      if (!w) window.location.href = fullUrl;
+    } else {
+      window.location.href = fullUrl;
+    }
+    setTimeout(function() {
+      a.setAttribute('href', rawHref);
+    }, 0);
+  }, true);
+})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HN8VZ8DYLD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HN8VZ8DYLD');
+</script>
+
+
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="permissions-policy" content="geolocation=(), microphone=(), camera=()">
 <link rel="alternate" hreflang="en-IN" href="https://www.ayodhyadharshan.com/contact.html">
 <link rel="alternate" hreflang="x-default" href="https://www.ayodhyadharshan.com/contact.html">
 
@@ -148,12 +196,12 @@
 
 <nav class="site-nav">
   <div class="nav-inner">
-    <a class="brand" href="index.html" aria-label="Ayodhya Dharshan home">
+    <a class="brand" href="/" aria-label="Ayodhya Dharshan home">
       <img width="500" height="500" src="assets/logo.webp" alt="Ayodhya Dharshan Logo" class="brand-mark" fetchpriority="high">
       <span class="brand-name">Ayodhya Dharshan<small>Teerth Yatra</small></span>
     </a>
     <div class="nav-links" id="navLinks">
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="destinations.html">Destinations</a>
       <a href="services.html">Services</a>
       <a href="about.html">About</a>
@@ -172,7 +220,7 @@
 
 <section class="page-hero">
   <div class="container">
-    <p class="crumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact</p>
+    <p class="crumb"><a href="/">Home</a> &nbsp;/&nbsp; Contact</p>
     <p class="eyebrow">Begin your yatra</p>
     <h1 class="display" style="font-size:clamp(2.6rem,5.4vw,4.4rem);">Tell us the cities<br>on your heart</h1>
     <p class="lead">Share your dates and dreams, and a yatra guide will craft a personal itinerary — with no obligation. Or simply call us; we love to talk darshan.</p>
@@ -190,18 +238,18 @@
       </div>
       <div class="contact-line">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M22 6l-10 7L2 6"/></svg></div>
-        <div><b>Email</b><a href="mailto:yatra@ayodhyadharshan.com">yatra@ayodhyadharshan.com</a><br><a href="mailto:hello@ayodhyadharshan.com">hello@ayodhyadharshan.com</a></div>
+        <div><b>Email</b><a href="mailto:yatra@ayodhyadharshan.com">yatra@ayodhyadharshan.com</a></div>
       </div>
       <div class="contact-line">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.4 7-11a7 7 0 10-14 0c0 4.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-        <div><b>Visit our office</b><span>Near RTO Office, Ayodhya,<br>Uttar Pradesh</span></div>
+        <div><b>Visit our office</b><span>Near RTO Office, Ayodhya Bypass Road,<br>Ayodhya, Uttar Pradesh 224123</span></div>
       </div>
       <div class="contact-line" style="border-bottom:none;">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2"/></svg></div>
         <div><b>Hours</b><span>Open all days · 7:00 am – 9:00 pm<br>On-yatra support available 24×7</span></div>
       </div>
 
-      <div class="frame arch reveal" style="height:250px;margin-top:24px;"><img width="600" height="400" src="assets/office-map.webp" alt="Ayodhya Dharshan Office Location Map near RTO Office Ayodhya" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+      <div class="frame arch reveal" style="height:250px;margin-top:24px;"><img width="600" height="400" src="assets/office-map.webp" alt="Ayodhya Dharshan Office Location Map near RTO Office Ayodhya Bypass Road 224123" fetchpriority="high" decoding="sync" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
       <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener" class="link-arrow" style="margin-top:14px;">Open in Google Maps
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 
@@ -209,8 +257,8 @@
         <h2 style="color:var(--maroon); margin-top:0; margin-bottom:10px; font-family:var(--font-display); font-size:1.15rem;">How to Reach Our Ayodhya Office</h2>
         <ul style="padding-left:18px; margin:0; font-size:0.92rem; color:var(--ink-2); line-height:1.55;">
           <li style="margin-bottom:6px;"><strong>By Air:</strong> 9 km (approx 20 mins) from Maharishi Valmiki International Airport (AYJ) via NH 27.</li>
-          <li style="margin-bottom:6px;"><strong>By Train:</strong> 6 km (approx 15 mins) from Ayodhya Dham Junction (AYC) or 8 km from Ayodhya Cantt Station (AY).</li>
-          <li style="margin-bottom:0;"><strong>By Road:</strong> Located near the RTO Office, Ayodhya. Easy highway access via Lucknow-Gorakhpur National Highway (NH 27).</li>
+          <li style="margin-bottom:6px;"><strong>By Train:</strong> 6 km (approx 15 mins) from Ayodhya Dham Junction (AY) or 8 km from Ayodhya Cantt Station (AYC).</li>
+          <li style="margin-bottom:0;"><strong>By Road:</strong> Near RTO Office, Ayodhya Bypass Road, Ayodhya 224123 (via Lucknow-Gorakhpur NH 27).</li>
         </ul>
       </div>
 
@@ -381,7 +429,7 @@
     <div><h4>Reach Us</h4>
       <a href="tel:+919235222399">+91 92352 22399</a>
       <a href="mailto:yatra@ayodhyadharshan.com">yatra@ayodhyadharshan.com</a>
-      <a href="contact.html">RTO Office, Ayodhya</a>
+      <a href="contact.html">Near RTO Office, Ayodhya Bypass Road, Ayodhya 224123</a>
       <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener">Find us on Google Maps</a>
       <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Ayodhya%20Dharshan%20tour%20packages." target="_blank" rel="noopener">WhatsApp · 24×7</a>
     </div>

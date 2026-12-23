@@ -14,6 +14,16 @@
       "source": "/yatra-cost-calculator.html",
       "destination": "/services.html",
       "permanent": true
+    },
+    {
+      "source": "/bangalore-to-ayodhya-tour-package.html",
+      "destination": "/bengaluru-to-ayodhya-tour-package.html",
+      "permanent": true
+    },
+    {
+      "source": "/bangalore-to-ayodhya-tour-package",
+      "destination": "/bengaluru-to-ayodhya-tour-package.html",
+      "permanent": true
     }
   ],
   "headers": [
@@ -39,6 +49,14 @@
         {
           "key": "Strict-Transport-Security",
           "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; script-src 'self' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://fundingchoicesmessages.google.com https: 'unsafe-inline' 'unsafe-eval'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://api.web3forms.com https:; img-src 'self' https: data:;"
         }
       ]
     },
@@ -56,7 +74,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
+          "value": "public, max-age=3600, must-revalidate"
         }
       ]
     },
@@ -65,7 +83,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
+          "value": "public, max-age=3600, must-revalidate"
         }
       ]
     },

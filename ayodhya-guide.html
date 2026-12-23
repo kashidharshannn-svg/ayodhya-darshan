@@ -1,6 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script>
+(function(){
+  try {
+    if (window.location && window.location.search) {
+      var sp = new URLSearchParams(window.location.search);
+      var rm = /^(name|fullname|full_name|fname|lname|phone|mobile|tel|contact|whatsapp|wa|email|mail|e-mail|msg|message|text|body|notes|comment|pickup|address|date|dates|travel_date|checkin|people|travellers|guests|pax|customer|user|lead|lead_id|otp|token)$/i;
+      var dirty = false;
+      Array.from(sp.keys()).forEach(function(k) {
+        var v = sp.get(k) || '';
+        if (rm.test(k) || /@/.test(v) || /\b\d{10,}\b/.test(v.replace(/[\s\-()+]/g, ''))) {
+          sp.delete(k);
+          dirty = true;
+        }
+      });
+      if (dirty && window.history && typeof window.history.replaceState === 'function') {
+        var qs = sp.toString();
+        window.history.replaceState(null, document.title, window.location.pathname + (qs ? '?' + qs : '') + (window.location.hash || ''));
+      }
+    }
+  } catch (e) {}
+  document.addEventListener('click', function(ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]') : null;
+    if (!a) return;
+    var rawHref = a.getAttribute('href') || '';
+    if (rawHref.indexOf('?') === -1) return;
+    var fullUrl = a.href;
+    var baseHref = rawHref.split('?')[0];
+    var openBlank = (a.getAttribute('target') || '').toLowerCase() === '_blank';
+    ev.preventDefault();
+    a.setAttribute('href', baseHref);
+    if (openBlank) {
+      var w = window.open(fullUrl, '_blank', 'noopener');
+      if (!w) window.location.href = fullUrl;
+    } else {
+      window.location.href = fullUrl;
+    }
+    setTimeout(function() {
+      a.setAttribute('href', rawHref);
+    }, 0);
+  }, true);
+})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HN8VZ8DYLD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HN8VZ8DYLD');
+</script>
 <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
 <meta charset="UTF-8">
@@ -22,6 +72,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Mukta:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Mukta:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="image" href="assets/destinations/ram-mandir.webp" fetchpriority="high">
 <link rel="stylesheet" href="css/style.css">
 
 <!-- WebPage Schema -->
@@ -119,12 +170,12 @@
 
 <nav class="site-nav">
   <div class="nav-inner">
-    <a class="brand" href="index.html" aria-label="Ayodhya Dharshan home">
+    <a class="brand" href="/" aria-label="Ayodhya Dharshan home">
       <img width="500" height="500" src="assets/logo.webp" alt="Ayodhya Dharshan Logo" class="brand-mark" fetchpriority="high">
       <span class="brand-name">Ayodhya Dharshan<small>Ayodhya · Kashi · Vrindavan Yatras</small></span>
     </a>
     <div class="nav-links" id="navLinks">
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="destinations.html">Destinations</a>
       <a href="services.html">Services</a>
       <a href="about.html">About</a>
@@ -133,6 +184,9 @@
     </div>
     <div class="nav-cta">
       <a href="contact.html" class="btn btn-primary" aria-label="Plan Your Yatra"><span class="btn-text">Plan Your Yatra</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
   </div>
 </nav>
@@ -141,7 +195,7 @@
 <!-- Hero Section -->
 <header class="hero" style="background: linear-gradient(rgba(45,20,15,0.7), rgba(45,20,15,0.85)), url('assets/destinations/ram-mandir.webp') center/cover no-repeat; padding: 100px 0 80px; text-align: center; color: #FFF;">
   <div class="container">
-    <p class="crumb" style="color: var(--gold-soft);"><a href="index.html" style="color:inherit;">Home</a> &nbsp;/&nbsp; Ayodhya Guide</p>
+    <p class="crumb" style="color: var(--gold-soft);"><a href="/" style="color:inherit;">Home</a> &nbsp;/&nbsp; Ayodhya Guide</p>
     <h1 style="color: #FCEFD9; font-size: clamp(2.2rem, 5vw, 3.8rem); margin: 0.3em 0 0.4em; font-family: var(--font-display); line-height: 1.1;">Shri Ayodhya Dham — Complete Spiritual &amp; Sacred Sightseeing Guide</h1>
     <p style="font-size: 1.25rem; max-width: 800px; margin: 0 auto; color: rgba(255,255,255,0.92); line-height: 1.6;">Step into the eternal abode of Bhagwan Shri Ram along the holy Saryu River. Discover sacred temples, ancient history, darshan timings, and divine ghats.</p>
   </div>
@@ -390,7 +444,7 @@
     <div><h4>Reach Us</h4>
       <a href="tel:+919235222399">+91 92352 22399</a>
       <a href="mailto:yatra@ayodhyadharshan.com">yatra@ayodhyadharshan.com</a>
-      <a href="contact.html">RTO Office, Ayodhya</a>
+      <a href="contact.html">Near RTO Office, Ayodhya Bypass Road, Ayodhya 224123</a>
       <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener">Find us on Google Maps</a>
       <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Ayodhya%20Dharshan%20tour%20packages." target="_blank" rel="noopener">WhatsApp · 24×7</a>
     </div>
@@ -421,5 +475,16 @@
   </a>
 </div>
 
+<script>
+(function(){
+  var t=document.getElementById('navToggle'), l=document.getElementById('navLinks');
+  if(t && l){
+    t.addEventListener('click', function(){
+      var open = l.classList.toggle('open');
+      t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+})();
+</script>
 </body>
 </html>
