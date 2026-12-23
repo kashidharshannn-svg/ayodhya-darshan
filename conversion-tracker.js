@@ -3,25 +3,50 @@
  * Measurement ID: G-HN8VZ8DYLD (Google Ads intentionally omitted)
  * Events:
  *   - page_view: collected automatically by gtag('config', 'G-HN8VZ8DYLD') in <head> (no duplicate call)
+ *   - form_start: collected automatically once per form by GA4 Enhanced Measurement (em_form) on G-HN8VZ8DYLD (no duplicate custom call)
  *   - package_view: fired once per load on package landing pages
- *   - form_start: fired once per form on first user interaction
  *   - generate_lead: fired ONLY after confirmed Web3Forms success (200 && data.success)
  *   - callback_request: fired ONLY after confirmed homepage callback Web3Forms success
- *   - whatsapp_click: fired on wa.me links or WhatsApp-only quick forms
+ *   - whatsapp_click: fired on wa.me links or WhatsApp-only quick forms (never sends prefilled ?text= or PII)
  *   - phone_click: fired on tel: links
- * Privacy: zero customer PII is ever sent in gtag event payloads or thankyou.html URLs.
+ * Privacy: zero customer PII or prefilled WhatsApp messages are ever sent in gtag event payloads or thankyou.html URLs.
  */
 (function() {
   const WEB3FORMS_ACCESS_KEY = 'eb6a0bc1-cc9b-48a4-8cee-7cd94d93ac27';
   const PAGE_PATH = window.location.pathname.split('/').pop() || 'index.html';
+  const PII_KEY_RE = /^(name|fullname|full_name|fname|lname|phone|mobile|tel|contact|whatsapp|wa|email|mail|e-mail|msg|message|text|body|notes|comment|pickup|address|date|dates|travel_date|checkin|people|travellers|guests|pax|customer|user|lead|lead_id|otp|token)$/i;
+
+  function sanitizeParams(params) {
+    const safe = {};
+    Object.keys(params || {}).forEach(function(key) {
+      if (PII_KEY_RE.test(key)) return;
+      const val = params[key];
+      if (typeof val === 'string') {
+        if (/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(val)) {
+          safe[key] = val.split('?')[0];
+          return;
+        }
+        if (/@/.test(val) || /\b\d{10,}\b/.test(val.replace(/[\s\-()+]/g, ''))) {
+          return;
+        }
+        if (/^https?:\/\//i.test(val) && val.indexOf('?') !== -1) {
+          safe[key] = val.split('?')[0];
+          return;
+        }
+      }
+      safe[key] = val;
+    });
+    return safe;
+  }
 
   function trackEvent(eventName, params) {
     if (typeof window.gtag === 'function') {
-      window.gtag('event', eventName, Object.assign({
+      const payload = sanitizeParams(Object.assign({
         send_to: 'G-HN8VZ8DYLD',
         page_path: window.location.pathname || '/',
         transport_type: 'beacon'
       }, params || {}));
+      window.gtag('event', eventName, payload);
     }
   }
 
@@ -214,18 +239,8 @@
         form.setAttribute('method', 'POST');
       }
 
-      // Track form_start strictly once per form on first user interaction
-      function handleFormStart() {
-        if (form.dataset.formStarted === '1') return;
-        form.dataset.formStarted = '1';
-        trackEvent('form_start', {
-          event_category: 'Form',
-          form_id: form.id || 'inline_form',
-          form_name: form.dataset.formName || cleanLabel(document.title.split('|')[0], PAGE_PATH)
-        });
-      }
-      form.addEventListener('focusin', handleFormStart, { once: true });
-      form.addEventListener('input', handleFormStart, { once: true });
+      // form_start is collected automatically once per form by GA4 Enhanced Measurement (em_form) on G-HN8VZ8DYLD.
+      // Do NOT fire a duplicate custom form_start event here.
 
       // Dedicated Web3Forms forms
       if (form.id === 'yatraForm') return;
