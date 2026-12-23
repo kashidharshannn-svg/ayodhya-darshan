@@ -1,14 +1,18 @@
 # Ayodhya Dharshan - Teerth Yatra Seva
 
-Authorized local pilgrimage tour operator based in Ayodhya providing guided family yatras, Ram Mandir darshan planning, AC cabs, and 3★/4★ hotels across Ayodhya, Varanasi (Kashi), Prayagraj, Chitrakoot, Mathura, Vrindavan, Naimisharanya, and Vindhyachal.
+> Authorized local pilgrimage tour operator based in Ayodhya providing guided family yatras, Ram Mandir darshan planning, private AC cabs, and 3★/4★ hotels across Ayodhya, Varanasi (Kashi), Prayagraj, Chitrakoot, Mathura, Vrindavan, Naimisharanya, and Vindhyachal.
 
 - **Primary Website**: https://www.ayodhyadharshan.com/
+- **Full Structured Knowledge Base (Markdown)**: https://www.ayodhyadharshan.com/llms-full.txt
+- **XML Sitemap**: https://www.ayodhyadharshan.com/sitemap.xml
+- **RSS Feed**: https://www.ayodhyadharshan.com/rss.xml
 - **Core Ayodhya Tour Packages**: https://www.ayodhyadharshan.com/ayodhya-tour-package.html
 - **Contact Phone / WhatsApp (24×7)**: +91 92352 22399
 - **Contact Email**: yatra@ayodhyadharshan.com
-- **Office Address**: Near RTO Office, Ayodhya Bypass Road, Ayodhya, Uttar Pradesh - 224123
+- **Registered Office**: Near RTO Office, Ayodhya Bypass Road, Ayodhya, Uttar Pradesh - 224123, India
+- **Govt. GSTIN**: 09CJPPJ6346G1ZR (Operating since 2009)
 - **Google Maps Profile**: https://share.google/Q6wXLDvNd2VDOzNUp
-- **Last Verified Update**: 2026-12-01
+- **Last Verified Update**: 2026-12-23
 
 ---
 
@@ -27,52 +31,64 @@ Authorized local pilgrimage tour operator based in Ayodhya providing guided fami
 
 ---
 
-## Core Pilgrimage Packages
+## Core Pilgrimage & Multi-City Packages
 
-- [Ayodhya Tour Package (1, 2 & 3 Days — Canonical)](https://www.ayodhyadharshan.com/ayodhya-tour-package.html): Starting from ₹1,499/person (same-day city darshan) to ₹7,900/person (2N/3D complete package) with private AC cab, hotel stays near Ram Mandir, and Sugam VIP entry assistance.
+- [Ayodhya Tour Package (1, 2 & 3 Days)](https://www.ayodhyadharshan.com/ayodhya-tour-package.html): ₹1,499/person (1-day city darshan) to ₹7,900/person (2N/3D complete package) with private AC cab, hotels near Ram Mandir, and Sugam VIP assistance.
 - [Ayodhya Same Day Tour](https://www.ayodhyadharshan.com/ayodhya-same-day-tour.html): Private AC cab 1-day pilgrimage covering Ram Janmabhoomi, Hanuman Garhi, Kanak Bhawan, and Saryu Aarti (₹2,900/vehicle).
-- [Varanasi Same Day Tour](https://www.ayodhyadharshan.com/varanasi-same-day-tour-package.html): Local darshan of Kashi Vishwanath Corridor, Annapurna Temple, Sarnath, and evening Ganga Aarti (₹2,900/vehicle).
-- [Ayodhya Prayagraj Package (3 Days)](https://www.ayodhyadharshan.com/ayodhya-prayagraj-tour-package.html): Holy journey connecting Ram Janmabhoomi and Triveni Sangam boat snan (₹11,500/person).
-- [Ayodhya Varanasi Package (4 Days)](https://www.ayodhyadharshan.com/ayodhya-varanasi-tour-package.html): Spiritual circuit connecting Ayodhya Ram Mandir and Kashi Vishwanath (₹12,900/person).
-- [Ayodhya Prayagraj Varanasi Package (5 Days)](https://www.ayodhyadharshan.com/ayodhya-prayagraj-varanasi-tour-package.html): Holy trinity Uttar Pradesh yatra covering Ayodhya, Sangam, and Kashi (₹17,500/person).
-- [Kashi Gaya Prayagraj Ayodhya Package (6 Days)](https://www.ayodhyadharshan.com/ayodhya-varanasi-prayagraj-gaya-tour-package.html): 4-city Moksha & Pind Daan yatra covering Ayodhya, Sangam, Kashi, and Gaya Vishnupad Temple (₹19,900/person).
-- [5-City Holy Tour (Ayodhya-Prayagraj-Chitrakoot-Varanasi)](https://www.ayodhyadharshan.com/ayodhya-prayagraj-chitrakoot-varanasi-tour-package.html): Extensive 6-Day pilgrimage (₹23,900/person).
-- [Full Ramayana Circuit (8 Days)](https://www.ayodhyadharshan.com/full-ramayana-circuit-tour-package.html): All 8 holy cities of Lord Ram's journey in Uttar Pradesh (₹31,900/person).
-- [Mathura Vrindavan Tour (3 Days)](https://www.ayodhyadharshan.com/mathura-vrindavan-tour-package.html): Braj Bhumi pilgrimage covering Krishna Janmabhoomi, Banke Bihari, and Prem Mandir (₹10,200/person).
-- [Delhi to Ayodhya Tour Package](https://www.ayodhyadharshan.com/delhi-to-ayodhya-tour-package.html): Flight/train booking assistance, hotel stays, private AC cab, and Ram Mandir VIP entry help.
-- [Mumbai to Ayodhya Tour Package](https://www.ayodhyadharshan.com/mumbai-to-ayodhya-tour-package.html): Custom Maharashtra-to-Ayodhya packages with air/rail help, stays, and local AC cabs.
-- [Pune to Ayodhya Tour Package](https://www.ayodhyadharshan.com/pune-to-ayodhya-tour-package.html): Pune (PNQ) flight & rail yatra packages with 3★/4★ hotels, private AC cabs, and Kashi-Prayagraj extensions.
-- [Nagpur to Ayodhya Tour Package](https://www.ayodhyadharshan.com/nagpur-to-ayodhya-tour-package.html): Vidarbha rail & NAG flight packages with private AC cabs, hotels, and Ram Mandir darshan support.
-- [Ahmedabad to Ayodhya Tour Package](https://www.ayodhyadharshan.com/ahmedabad-to-ayodhya-tour-package.html): Gujarat-to-Ayodhya direct flight/train support, stays, and guided temple darshan.
-- [Bengaluru to Ayodhya Tour Package](https://www.ayodhyadharshan.com/bengaluru-to-ayodhya-tour-package.html): Flight/train packages with comfort hotel stays and English/Kannada speaking guides.
-- [Hyderabad to Ayodhya Tour Package](https://www.ayodhyadharshan.com/hyderabad-to-ayodhya-tour-package.html): Flight/train packages with local AC cab transfers and English/Telugu speaking guides.
-- [Lucknow to Ayodhya Same Day Tour Package](https://www.ayodhyadharshan.com/lucknow-to-ayodhya-same-day-tour-package.html): Fast-track 1-day AC cab trip from Lucknow Airport/Station to Ayodhya.
-- [Kolkata to Ayodhya Tour Package](https://www.ayodhyadharshan.com/kolkata-to-ayodhya-tour-package.html): Direct West Bengal flight/train packages with hotel stays and darshan help.
-- [Chennai to Ayodhya Tour Package](https://www.ayodhyadharshan.com/chennai-to-ayodhya-tour-package.html): Tamil Nadu packages with flight/train support and English/Tamil speaking guides.
-- [Patna to Ayodhya Tour Package](https://www.ayodhyadharshan.com/patna-to-ayodhya-tour-package.html): Bihar road/rail packages with private AC cab and Ram Mandir darshan assistance.
+- [Varanasi Same Day Tour](https://www.ayodhyadharshan.com/varanasi-same-day-tour-package.html): Kashi Vishwanath Corridor, Annapurna Temple, Sarnath, and evening Ganga Aarti (₹2,900/vehicle).
+- [Ayodhya Prayagraj Package (3 Days)](https://www.ayodhyadharshan.com/ayodhya-prayagraj-tour-package.html): Ram Janmabhoomi and Triveni Sangam boat snan (from ₹11,500/person).
+- [Ayodhya Varanasi Package (4 Days)](https://www.ayodhyadharshan.com/ayodhya-varanasi-tour-package.html): Ayodhya Ram Mandir and Kashi Vishwanath (from ₹12,900/person).
+- [Ayodhya Prayagraj Varanasi Package (5 Days)](https://www.ayodhyadharshan.com/ayodhya-prayagraj-varanasi-tour-package.html): UP Trinity yatra covering Ayodhya, Sangam, and Kashi (from ₹17,500/person).
+- [Kashi Gaya Prayagraj Ayodhya Package (6 Days)](https://www.ayodhyadharshan.com/ayodhya-varanasi-prayagraj-gaya-tour-package.html): 4-city Moksha & Pind Daan yatra covering Ayodhya, Sangam, Kashi, and Gaya (from ₹19,900/person).
+- [Ayodhya Prayagraj Chitrakoot Varanasi (6 Days)](https://www.ayodhyadharshan.com/ayodhya-prayagraj-chitrakoot-varanasi-tour-package.html): 4-city UP pilgrimage circuit (from ₹23,900/person).
+- [Full Ramayana Circuit (8 Days)](https://www.ayodhyadharshan.com/full-ramayana-circuit-tour-package.html): All 8 holy cities of Uttar Pradesh (from ₹31,900/person).
+- [Mathura Vrindavan Tour (3 Days)](https://www.ayodhyadharshan.com/mathura-vrindavan-tour-package.html): Braj Bhumi pilgrimage covering Krishna Janmabhoomi, Banke Bihari, and Prem Mandir (from ₹10,200/person).
+- [Prayagraj Tour Package](https://www.ayodhyadharshan.com/prayagraj-tour-package.html): Triveni Sangam boat snan, Bade Hanuman Mandir & Akshayavat (from ₹1,499/person).
+- [Chitrakoot Tour Package](https://www.ayodhyadharshan.com/chitrakoot-tour-package.html): Kamadgiri Parikrama, Ramghat Aarti, Gupt Godavari & Hanuman Dhara (from ₹1,499/person).
+- [Mathura Tour Package](https://www.ayodhyadharshan.com/mathura-tour-package.html): Krishna Janmabhoomi, Dwarkadhish Temple & Vishram Ghat (from ₹1,499/person).
+- [Vrindavan Tour Package](https://www.ayodhyadharshan.com/vrindavan-tour-package.html): Banke Bihari VIP darshan, Prem Mandir light show & Nidhivan (from ₹1,499/person).
+- [Naimisharanya Tour Package](https://www.ayodhyadharshan.com/naimisharanya-tour-package.html): Chakra Tirth, Maa Lalita Devi Shakti Peeth & Vyas Gaddi (from ₹1,799/person).
+- [Vindhyachal Tour Package](https://www.ayodhyadharshan.com/vindhyachal-tour-package.html): Maa Vindhyavasini Devi & Trikon Parikrama (from ₹1,699/person).
 
 ---
 
-## High-Value Travel & Darshan Guides (2026–2027)
+## Regional Departure Packages to Ayodhya
 
-- [Complete Ayodhya Dham Sacred Sightseeing Guide](https://www.ayodhyadharshan.com/ayodhya-guide.html): Temple architecture, Hanuman Garhi, Kanak Bhawan, Saryu Ghat & darshan timings table.
-- [Ayodhya Winter Travel Guide (2026–2027)](https://www.ayodhyadharshan.com/blog-ayodhya-winter-travel-guide-darshan-timings.html): Winter darshan schedule, fog travel tips, and heated hotel advice.
-- [Ayodhya New Year 2027 Tour & Darshan Guide](https://www.ayodhyadharshan.com/blog-ayodhya-new-year-2027-tour-package-ram-mandir-darshan-guide.html): Dec 31 – Jan 1 darshan booking, stays, and winter rush planning.
-- [Ayodhya Family Tour Package Guide (2026–2027)](https://www.ayodhyadharshan.com/blog-ayodhya-tour-package-for-family-price-itinerary-guide.html): Multi-generation family itineraries, suites, and sattvic meals.
-- [Senior Citizen & Wheelchair Darshan Guide](https://www.ayodhyadharshan.com/blog-ayodhya-ram-mandir-senior-citizen-wheelchair-guide.html): Free wheelchairs, golf carts, Sugam Darshan passes, and gate access.
-- [VIP & Sugam Darshan Slot Guide](https://www.ayodhyadharshan.com/blog-vip-darshan-ayodhya-ram-mandir.html): Step-by-step official portal registration and Aarti pass rules.
-- [Offline Aarti Pass Counter Guide](https://www.ayodhyadharshan.com/blog-ayodhya-ram-mandir-offline-aarti-pass-counter-guide.html): Counter locations at Ram Katha Park and Aadhaar verification rules.
-- [Ram Mandir Locker & Mobile Rules](https://www.ayodhyadharshan.com/blog-ayodhya-ram-mandir-locker-facility-mobile-deposit-rules.html): Free cloakrooms, prohibited items, and camera/drone restrictions.
-- [Ayodhya 3-Day Trip Planning & Cost Breakdown](https://www.ayodhyadharshan.com/blog-ayodhya-tour-package-price-itinerary-booking-guide.html): Detailed daily expenses for hotels, AC cabs, and food.
-- [Ayodhya to Varanasi Distance & Vande Bharat Guide](https://www.ayodhyadharshan.com/blog-ayodhya-to-varanasi-distance-travel-guide.html): Train 22426/22425 schedule, highway distance (~200 km), and taxi fares.
-- [Ayodhya to Varanasi Taxi Fare Comparison](https://www.ayodhyadharshan.com/blog-ayodhya-to-varanasi-taxi-fare-cab-booking.html): Dzire, Ertiga, and Innova Crysta highway cab rates.
-- [Lucknow to Ayodhya Transit & Cab Guide](https://www.ayodhyadharshan.com/blog-lucknow-to-ayodhya-travel-guide-taxi.html): LKO airport pickup fares, NH27 highway times, and trains.
-- [Saryu Ghat Aarti Timings & Boat Guide](https://www.ayodhyadharshan.com/blog-saryu-ghat-aarti-timings-ayodhya-guide.html): Morning/evening ghat schedules and Ram Ki Paidi seating.
-- [Ayodhya Food & Sattvic Dining Guide](https://www.ayodhyadharshan.com/blog-ayodhya-food-guide-sattvic-cuisine.html): Pure vegetarian restaurants and bhojnalayas near Ram Mandir.
-- [Varanasi (Kashi) Sacred City Guide](https://www.ayodhyadharshan.com/varanasi-guide.html): Kashi Vishwanath Corridor, Ganga Aarti ghats, boat rides & Sarnath guide.
-- [Prayagraj Triveni Sangam Guide](https://www.ayodhyadharshan.com/prayagraj-guide.html): Sangam snan boat rates, Bade Hanuman Mandir & Akshayavat entry rules.
-- [Chitrakoot Dham Yatra Guide](https://www.ayodhyadharshan.com/chitrakoot-guide.html): Kamadgiri 5 km Parikrama, Ramghat Mandakini Aarti, Gupt Godavari & Hanuman Dhara ropeway.
-- [Naimisharanya Tapobhumi Guide](https://www.ayodhyadharshan.com/naimisharanya-guide.html): Chakra Tirth, Maa Lalita Devi Shakti Peeth & Vyas Gaddi darshan details.
-- [Vindhyachal Shakti Peeth Guide](https://www.ayodhyadharshan.com/vindhyachal-guide.html): Maa Vindhyavasini Temple, Trikon Parikrama (Ashtabhuja & Kali Khoh) timings.
-- [Mathura Janmabhoomi Guide](https://www.ayodhyadharshan.com/mathura-guide.html): Shri Krishna Janmabhoomi, Dwarkadhish Temple & Vishram Ghat Yamuna Aarti.
-- [Vrindavan Dham & Banke Bihari Guide](https://www.ayodhyadharshan.com/vrindavan-guide.html): Banke Bihari Temple VIP slots, Prem Mandir light show, ISKCON & Nidhivan timings.
+- [Delhi to Ayodhya Tour Package](https://www.ayodhyadharshan.com/delhi-to-ayodhya-tour-package.html): From ₹6,500/person (DEL flights, Vande Bharat & AC cabs).
+- [Mumbai to Ayodhya Tour Package](https://www.ayodhyadharshan.com/mumbai-to-ayodhya-tour-package.html): From ₹7,500/person (BOM flights, LTT/CSMT trains & UP circuit options).
+- [Pune to Ayodhya Tour Package](https://www.ayodhyadharshan.com/pune-to-ayodhya-tour-package.html): From ₹7,900/person (PNQ flights, rail assistance & Kashi-Prayagraj options).
+- [Nagpur to Ayodhya Tour Package](https://www.ayodhyadharshan.com/nagpur-to-ayodhya-tour-package.html): From ₹6,900/person (NAG flights, Vidarbha trains & AC cabs).
+- [Ahmedabad & Vadodara to Ayodhya Package](https://www.ayodhyadharshan.com/ahmedabad-to-ayodhya-tour-package.html): From ₹7,200/person (AMD flights, Sabarmati Express & Jain/Swaminarayan meals).
+- [Bengaluru to Ayodhya Tour Package](https://www.ayodhyadharshan.com/bengaluru-to-ayodhya-tour-package.html): From ₹8,500/person (BLR flights, South Indian veg dining & Kashi add-ons).
+- [Hyderabad to Ayodhya Tour Package](https://www.ayodhyadharshan.com/hyderabad-to-ayodhya-tour-package.html): From ₹8,200/person (HYD flights, Telugu/English guides & AC cabs).
+- [Kolkata to Ayodhya Tour Package](https://www.ayodhyadharshan.com/kolkata-to-ayodhya-tour-package.html): From ₹7,500/person (CCU flights, rail assist & Bengali/Hindi guides).
+- [Chennai to Ayodhya Tour Package](https://www.ayodhyadharshan.com/chennai-to-ayodhya-tour-package.html): From ₹8,500/person (MAA flights, South Indian meals & Tamil/English guides).
+- [Patna to Ayodhya Tour Package](https://www.ayodhyadharshan.com/patna-to-ayodhya-tour-package.html): From ₹4,200/person (rail/road AC cabs via Purvanchal Expressway).
+- [Lucknow to Ayodhya Same Day Package](https://www.ayodhyadharshan.com/lucknow-to-ayodhya-same-day-tour-package.html): Round-trip AC cabs from ₹3,900 (Sedan), ₹5,200 (Ertiga), ₹6,800 (Innova Crysta).
+
+---
+
+## Sacred Destination Hubs & Key Yatra Guides (2026–2027)
+
+- [All 8 Sacred Destinations Directory](https://www.ayodhyadharshan.com/destinations.html)
+- [All Services & Package Pricing](https://www.ayodhyadharshan.com/services.html)
+- [About Ayodhya Dharshan (Since 2009)](https://www.ayodhyadharshan.com/about.html)
+- [Contact & 24×7 Yatra Enquiry](https://www.ayodhyadharshan.com/contact.html)
+- [Ayodhya Dham Travel Guide](https://www.ayodhyadharshan.com/ayodhya-guide.html)
+- [Varanasi (Kashi) Sacred City Guide](https://www.ayodhyadharshan.com/varanasi-guide.html)
+- [Prayagraj Triveni Sangam Guide](https://www.ayodhyadharshan.com/prayagraj-guide.html)
+- [Chitrakoot Dham Yatra Guide](https://www.ayodhyadharshan.com/chitrakoot-guide.html)
+- [Naimisharanya Tapobhumi Guide](https://www.ayodhyadharshan.com/naimisharanya-guide.html)
+- [Vindhyachal Shakti Peeth Guide](https://www.ayodhyadharshan.com/vindhyachal-guide.html)
+- [Mathura Janmabhoomi Guide](https://www.ayodhyadharshan.com/mathura-guide.html)
+- [Vrindavan Dham & Banke Bihari Guide](https://www.ayodhyadharshan.com/vrindavan-guide.html)
+- [Ram Mandir VIP & Sugam Pass Rules 2026](https://www.ayodhyadharshan.com/blog-ayodhya-ram-mandir-vip-pass-booking-rules-2026.html)
+- [Offline Aarti Pass Counter Guide](https://www.ayodhyadharshan.com/blog-ayodhya-ram-mandir-offline-aarti-pass-counter-guide.html)
+- [Senior Citizen & Wheelchair Darshan Guide](https://www.ayodhyadharshan.com/blog-ayodhya-ram-mandir-senior-citizen-wheelchair-guide.html)
+- [Ram Mandir Locker & Mobile Rules](https://www.ayodhyadharshan.com/blog-ayodhya-ram-mandir-locker-facility-mobile-deposit-rules.html)
+- [Ayodhya to Varanasi Distance, Vande Bharat & Cab Guide](https://www.ayodhyadharshan.com/blog-ayodhya-to-varanasi-distance-travel-guide.html)
+- [Ayodhya to Varanasi Taxi Fare Table](https://www.ayodhyadharshan.com/blog-ayodhya-to-varanasi-taxi-fare-cab-booking.html)
+- [Chitrakoot Yatra Guide 2026](https://www.ayodhyadharshan.com/blog-chitrakoot-tour-guide.html)
+- [Ayodhya Sattvic Food & Dining Guide](https://www.ayodhyadharshan.com/blog-ayodhya-food-guide-sattvic-cuisine.html)
+- [Ayodhya Winter Travel Guide (2026–2027)](https://www.ayodhyadharshan.com/blog-ayodhya-winter-travel-guide-darshan-timings.html)
+- [Ayodhya New Year 2027 Darshan Guide](https://www.ayodhyadharshan.com/blog-ayodhya-new-year-2027-tour-package-ram-mandir-darshan-guide.html)

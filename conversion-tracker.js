@@ -4,6 +4,8 @@
 (function() {
   function initFormHandlers() {
     document.querySelectorAll('form').forEach(form => {
+      // Skip forms with dedicated API submit handlers (e.g. contact.html #yatraForm)
+      if (form.id === 'yatraForm') return;
       // Set action attribute if empty so HTML validation passes cleanly
       if (!form.getAttribute('action')) {
         form.setAttribute('action', 'thankyou.html');
