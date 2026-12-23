@@ -404,7 +404,7 @@
       
       <div class="form-ok" id="formOk">🙏 Thank you! Your enquiry has been received — a yatra guide will reach out to you shortly.</div>
       
-      <form id="yatraForm" action="thankyou.html" novalidate>
+      <form id="yatraForm" action="thankyou.html" method="POST" novalidate>
         <div class="field-row">
           <div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text" placeholder="Your Name" required></div>
           <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" placeholder="+91 ..." required></div>
@@ -671,8 +671,22 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 // Form submission handler
 const form=document.getElementById('yatraForm'), ok=document.getElementById('formOk');
+let errBox = document.getElementById('formError');
+if (form && !errBox) {
+  errBox = document.createElement('div');
+  errBox.id = 'formError';
+  errBox.setAttribute('role', 'alert');
+  errBox.style.cssText = 'display:none; background:#fef2f2; border:1px solid #fecaca; color:#991b1b; padding:12px 14px; border-radius:8px; margin-bottom:14px; font-size:0.92rem; line-height:1.5;';
+  form.parentNode.insertBefore(errBox, form);
+}
+function showFormError(msg) {
+  if (errBox) { errBox.textContent = msg; errBox.style.display = 'block'; }
+  else { alert(msg); }
+}
+
 form?.addEventListener('submit',(e)=>{
   e.preventDefault();
+  if (errBox) { errBox.style.display = 'none'; errBox.textContent = ''; }
   if(!form.name.value.trim()||!form.phone.value.trim()||!form.date.value.trim()){ form.reportValidity&&form.reportValidity(); return; }
   
   const submitButton = form.querySelector('button[type="submit"]');
@@ -708,25 +722,34 @@ form?.addEventListener('submit',(e)=>{
       subject: "New Tour Enquiry from Ayodhya Dharshan Website"
     })
   })
-  .then(response => response.json())
-  .then(data => {
-    if (data.success) {
+  .then(response => response.json().catch(() => ({ success: false })).then(data => ({ httpOk: response.ok, data })))
+  .then(({ httpOk, data }) => {
+    if (httpOk && data && data.success) {
+      try {
+        sessionStorage.setItem('ayodhya_yatra_enquiry', JSON.stringify({
+          name: nameVal.trim(),
+          phone: phoneVal.trim(),
+          city: cityVal || 'Ramayana Circuit',
+          people: peopleVal || '1-2',
+          dates: dateVal || 'Not Specified'
+        }));
+      } catch (_) {}
+      if (typeof window.ayodhyaTrackConfirmedLead === 'function') {
+        window.ayodhyaTrackConfirmedLead(cityVal || 'Ramayana Circuit');
+      } else if (typeof window.gtag === 'function') {
+        window.gtag('event', 'generate_lead', { event_category: 'Enquiry', event_label: cityVal || 'Ramayana Circuit', value: 1, transport_type: 'beacon' });
+      }
       form.reset();
-      const nameEnc = encodeURIComponent(nameVal);
-      const phoneEnc = encodeURIComponent(phoneVal);
-      const cityEnc = encodeURIComponent(cityVal);
-      const travellersEnc = encodeURIComponent(peopleVal);
-      const datesEnc = encodeURIComponent(dateVal);
-      window.location.href = `thankyou.html?name=${nameEnc}&phone=${phoneEnc}&city=${cityEnc}&people=${travellersEnc}&dates=${datesEnc}`;
+      window.location.href = 'thankyou.html';
     } else {
-      alert("Something went wrong. Please try again.");
-      submitButton.disabled = false;
-      submitButton.innerHTML = originalText;
+      showFormError((data && data.message) || "Unable to submit your enquiry right now. Please try again or call/WhatsApp +91 92352 22399.");
     }
   })
   .catch(error => {
     console.error(error);
-    alert("Connection error. Please try again.");
+    showFormError("Network connection error. Please try again or call/WhatsApp +91 92352 22399.");
+  })
+  .finally(() => {
     submitButton.disabled = false;
     submitButton.innerHTML = originalText;
   });

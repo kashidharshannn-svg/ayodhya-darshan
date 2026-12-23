@@ -246,7 +246,6 @@
       <a href="mailto:yatra@ayodhyadharshan.com">yatra@ayodhyadharshan.com</a>
       <a href="contact.html">RTO Office, Ayodhya</a>
       <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener">Find us on Google Maps</a>
-      <a href="https://share.google/Q6wXLDvNd2VDOzNUp" target="_blank" rel="noopener">Find us on Google Maps</a>
       <a href="https://wa.me/919235222399?text=Jai%20Shree%20Ram!%20I%20want%20to%20enquire%20about%20Ayodhya%20Dharshan%20tour%20packages.">WhatsApp · 24×7</a>
     </div>
   </div>
@@ -261,13 +260,23 @@
   const navToggle=document.getElementById('navToggle'), navLinks=document.getElementById('navLinks');
   navToggle?.addEventListener('click',()=>navLinks.classList.toggle('open'));
 
-  // Get query parameters
-  const params = new URLSearchParams(window.location.search);
-  const name = params.get('name') || '';
-  const phone = params.get('phone') || '';
-  const city = params.get('city') || 'Ramayana Circuit';
-  const people = params.get('people') || '1-2';
-  const dates = params.get('dates') || 'Not specified';
+  // Strip any legacy query parameters so personal info never stays in URLs or Referer headers
+  if (window.location.search && window.history && typeof window.history.replaceState === 'function') {
+    window.history.replaceState({}, document.title, window.location.pathname);
+  }
+
+  // Read enquiry summary strictly from sessionStorage (never from URL query parameters)
+  let enquiry = {};
+  try {
+    const raw = sessionStorage.getItem('ayodhya_yatra_enquiry');
+    if (raw) enquiry = JSON.parse(raw) || {};
+  } catch (_) {}
+
+  const name = enquiry.name || '';
+  const phone = enquiry.phone || '';
+  const city = enquiry.city || 'Ramayana Circuit';
+  const people = enquiry.people || '1-2';
+  const dates = enquiry.dates || 'Not specified';
 
   // Personalize page content
   if (name) {
@@ -276,13 +285,16 @@
   }
 
   // Build custom WhatsApp link with pre-filled details
-  const whatsappMsg = `Jai Shree Ram! I just submitted an enquiry on the website:
-- Name: ${name}
-- Phone: ${phone}
-- Destination: ${city}
-- Travellers: ${people}
-- Dates: ${dates}
-Please share details and packages.`;
+  const whatsappLines = [
+    'Jai Shree Ram! I just submitted an enquiry on the website:',
+    name ? `- Name: ${name}` : '',
+    phone ? `- Phone: ${phone}` : '',
+    `- Destination: ${city}`,
+    `- Travellers: ${people}`,
+    `- Dates: ${dates}`,
+    'Please share details and packages.'
+  ].filter(Boolean);
+  const whatsappMsg = whatsappLines.join('\n');
 
   const finalWhatsappUrl = `https://wa.me/919235222399?text=${encodeURIComponent(whatsappMsg)}`;
   document.getElementById('whatsappBtn').href = finalWhatsappUrl;

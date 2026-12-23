@@ -657,6 +657,7 @@
 
 <script>
 document.querySelectorAll('form').forEach(form => {
+  form.dataset.waHandled = '1';
   form.addEventListener('submit', function(e) {
     e.preventDefault();
     const name = this.querySelector('[name="name"]')?.value || 'Guest';
@@ -667,10 +668,17 @@ document.querySelectorAll('form').forEach(form => {
     const waUrl = `https://wa.me/919235222399?text=${encodeURIComponent(
       `Hi Ayodhya Dharshan! New Inquiry:\nPackage: ${pkg}\nName: ${name}\nPhone: ${phone}\nDate/Pickup: ${date}`
     )}`;
+    const waLabel = (typeof pkg !== 'undefined' ? pkg : (typeof srv !== 'undefined' ? srv : document.title));
+    if (typeof window.ayodhyaTrackWhatsApp === 'function') {
+      window.ayodhyaTrackWhatsApp(waLabel, 'quick_whatsapp_form');
+    } else if (typeof window.gtag === 'function') {
+      window.gtag('event', 'whatsapp_click', { event_category: 'WhatsApp', event_label: waLabel, source: 'quick_whatsapp_form', transport_type: 'beacon' });
+    }
     
     window.location.href = waUrl;
   });
 });
 </script>
+<script src="conversion-tracker.js" defer></script>
 </body>
 </html>
